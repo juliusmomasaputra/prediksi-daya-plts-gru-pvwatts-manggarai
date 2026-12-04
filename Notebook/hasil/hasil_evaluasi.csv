@@ -1,0 +1,4 @@
+,RMSE,MAE,R2,RMSE (std antar seed)
+Persistence,0.851,0.606,0.347,
+Random Forest,0.755,0.54,0.485,
+GRU (rata-rata seed),0.743,0.541,0.502,0.002

@@ -1,0 +1,4 @@
+model,RMSE_kW,MAE_kW,rata2_prediksi_kW,rata2_aktual_kW
+GRU,0.0649,0.046,0.5277,0.5186
+Random Forest,0.0664,0.0464,0.5296,0.5186
+Persistence,0.0749,0.0522,0.5185,0.5186
